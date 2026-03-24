@@ -1,0 +1,148 @@
+https://www.reddit.com/r/flipperhacks/comments/1rzt1rf/comment/obwqwby/?context=3
+
+
+Accéder à flipperhacks
+r/flipperhacks
+•
+-5 j
+t4c_23
+
+Simple Linux Bashscript to enable Emulation in ProtoPirate
+Community
+Hey folkz.
+
+I set up a simple script to
+
+get actual ProtoPirate Sources
+
+Patch the ProtoPirate App to enable emulation (sending)
+
+Script checks for pipx/ufbt installation and installs it for you, if you miss those tools
+
+compiles ProtoPirate App for you.
+
+Script is written for unleashed and output should run for momentum as well. If not, you will find some notes for enabling momentum in the script as well.
+
+Feedback very welcome cause this is not heavily tested yet and initially was only for personal purpose, but I see many people struggle getting PP sending enabled.
+
+Have phun!
+
+https://github.com/t4c/scriptyard/blob/main/f0/piratebuild.sh
+
+Regards
+t4c
+
+
+Upvote
+8
+
+Downvote
+
+4
+Accéder aux commentaires
+
+
+Partager
+Rejoindre la conversation
+Trier par :
+
+Meilleurs
+
+Rechercher des commentaires
+Développer la recherche de commentaires
+Section des commentaires
+avatar u/RocketGod_666
+RocketGod_666
+•
+il y a 5 j
+😎🤘
+
+
+Upvote
+3
+
+Downvote
+
+Répondre
+
+Récompenser
+
+Partager
+
+dellycem
+•
+il y a 5 j
+For SDK you can use the links below;
+
+Official
+
+https://update.flipperzero.one/firmware/directory.json
+
+Unleashed
+
+https://up.unleashedflip.com/directory.json
+
+Momentum
+
+https://up.momentum-fw.dev/firmware/directory.json
+
+do not forget to use --channel dev or --channel release
+
+
+Upvote
+0
+
+Downvote
+
+Répondre
+
+Récompenser
+
+Partager
+
+avatar u/pr0tag
+pr0tag
+•
+il y a 5 j
+Following post
+
+
+Upvote
+-1
+
+Downvote
+
+Répondre
+
+Récompenser
+
+Partager
+
+avatar u/Sad-Rub-4417
+Sad-Rub-4417
+•
+il y a 16 min
+•
+Modifié il y a il y a 1 min
+Hi, I’m trying to do the same thing but when I click the receive button the app crashes. I already folow you on GitHub i am Kaliwinki —do you think you could publish the fap please?
+
+
+
+Upvote
+1
+
+Downvote
+
+Répondre
+
+Récompenser
+
+Partager
+
+2
+
+avatar u/Sad-Rub-4417
+Sad-Rub-4417
+•
+il y a 1 min
+u/t4c_23 now work , i have increased the value for the amount of RAM allocated to the application [ stack_size=4 * 1024, ] and now it works. Thank you very much my friend. The sharing you did is greatly appreciated.
